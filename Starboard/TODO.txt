@@ -1,0 +1,2 @@
+- Implement crash recovery
+Should SC crash, redetect hwind and reapply overlay.
